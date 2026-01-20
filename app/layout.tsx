@@ -11,7 +11,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: 'Task Tracker | Manage Your Daily Tasks',
   description: 'A modern personal task tracker to manage your daily tasks with ease. Create, update, delete tasks, and export to PDF or Excel.',
-  generator: 'v0.app',
+  // generator: 'v0.app',
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
